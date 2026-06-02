@@ -1,0 +1,15 @@
+Les permite Construir herramientas propias con tecnologías gratuitas
+ garantizando la independencia y el libre albedrio total de las 
+ comunidades. Al ser dueños del sistema, los datos locales nunca 
+ serán vigilados, bloqueados ni vendidos por terceros. Además, 
+ el acceso gratuito a estos recursos elimina el pago de licencias 
+ costosas a grandes empresas comerciales. Por consiguiente, el dinero 
+ ahorrado puede invertirse directamente en los requerimientos de los 
+ proyectos. De igual manera, permite diseñar aplicaciones adaptadas a
+  la medida exacta de la realidad y los retos del campo. Asimismo, 
+  este proceso motiva y fomenta los conocimientos tecnológicos, 
+  para que se aprenda y sea útil para la misma comunidad. 
+  Por otro lado, promueve la solidaridad al poder compartir esos 
+  avances libremente con otras organizaciones. En conclusión, usar 
+  código abierto protege la soberanía, la información y la autonomía 
+  del trabajo ciudadano.
